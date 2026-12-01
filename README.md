@@ -1,2 +1,2 @@
-# data-visualization
+# python stuff
 using visualization libraries
